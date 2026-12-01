@@ -1,0 +1,22 @@
+# Secrets and local environment config
+.env
+config/airflow.cfg
+
+# Airflow runtime logs
+logs/
+
+# Generated pipeline data (remove if you want to commit sample CSVs)
+data/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
